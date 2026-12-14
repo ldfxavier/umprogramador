@@ -4,6 +4,8 @@ Data de referência: **14 de dezembro de 2026** (America/Sao_Paulo). Projeto: **
 
 ## Status geral
 
+> Atualização solicitada pelo proprietário: downloads de currículo mantidos; fundação da XM CODE corrigida para **2026** no site e nos quatro PDFs; retrato substituído por uma versão de aparência mais natural. O registro original de 2023 permanece apenas no snapshot histórico de auditoria. Os resultados de Lighthouse abaixo são da entrega anterior à troca da foto.
+
 Implementação concluída e validada localmente, com pendências editoriais explícitas abaixo. Checkpoints 0 a 7 executados. Não houve deploy, push, commit, alteração de credenciais ou comunicação com terceiros. A revisão humana das informações pendentes continua necessária antes de uma publicação em produção.
 
 O posicionamento agora é **Software & AI Solutions Architect**, com a versão **Arquiteto de Software e Soluções de Inteligência Artificial**, apoiado em **Founder & CTO at XM CODE | Senior Software Engineer**. Os cargos oficiais do histórico foram preservados.
@@ -256,3 +258,18 @@ O inventário abaixo registra os arquivos versionáveis criados, alterados e sub
 - `app/page.tsx`
 - `app/politica-de-privacidade/page.tsx`
 - `pnpm-lock.yaml`
+
+## Ajustes posteriores solicitados pelo proprietário
+
+- Downloads, seção de currículos e navegação mantidos, conforme a última orientação.
+- XM CODE: **2026 — PRESENTE / 2026 — PRESENT**, corrigido na fonte de dados e nos quatro PDFs. As datas das demais empresas permanecem inalteradas. O teste de histórico registra explicitamente essa correção autorizada, sem reescrever o snapshot original.
+- Retrato ativo: `public/images/lucas-xavier-natural.png`. Original preservado em `public/images/lucas-xavier.png`. A referência central do perfil também atualiza a imagem do JSON-LD.
+- Edição realizada com a ferramenta integrada `image_gen`, seguindo a skill `imagegen`, sem CLI ou API adicional configurada no projeto. A imagem continua sendo uma edição por IA; não é uma recuperação de uma fotografia original não fornecida.
+
+### Prompt utilizado na edição do retrato
+
+```text
+Use case: identity-preserve. Asset type: professional portrait for Lucas Xavier's personal software architect portfolio. Edit target: the supplied existing portrait, which currently looks overly synthetic. Primary request: make a restrained, natural photographic version of this exact portrait, preserving the person's identity and recognizability. Keep facial geometry, eye color, nose, mouth, apparent age, salt-and-pepper beard, hairline, hairstyle, head orientation, gaze, body proportions, blue suit, white shirt and tie. Do not beautify, rejuvenate, slim, reshape, or invent facial features. Use plausible soft indirect window light with gentle natural shadow variation, realistic unretouched skin with subtle pores and natural under-eye texture, irregular individual beard hairs, natural fabric texture and folds. Reduce the overly glossy eyes, smooth plastic skin, overly perfect grooming, cutout edges, and uniform synthetic studio lighting. Replace the conspicuously artificial blurred office background with a simple neutral warm gray wall, naturally slightly out of focus, no objects or props. Preserve the original head-and-shoulders composition in a square portrait with enough space above the head, no cropping of the hair. A credible understated editorial headshot, modest camera contrast, true-to-life color. No dramatic cinematic light, no glamor retouching, no exaggerated grain, no painterly texture, no text, no watermark. The goal is a subtle believable correction of the same person, not a different person or a stylized AI headshot.
+```
+
+Validação desta atualização: lint, TypeScript, cinco testes de conteúdo, validação dos quatro PDFs, build de produção e os dois testes de navegador das páginas principais passaram. Os PDFs mantêm três páginas e 14 links cada. Downloads preservados em ambos os idiomas. Nenhum deploy ou push realizado.

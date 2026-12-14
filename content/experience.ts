@@ -6,7 +6,7 @@ export const experiences: Experience[] = [
 			'Fundador & CTO / Lead Software Architect',
 			'Founder & CTO / Lead Software Architect'
 		),
-		period: l('2023 — PRESENTE', '2023 — PRESENT'),
+		period: l('2026 — PRESENTE', '2026 — PRESENT'),
 		location: l('Brasília, DF', 'Brasília, Brazil'),
 		url: 'https://xmcode.com.br',
 		description: l(

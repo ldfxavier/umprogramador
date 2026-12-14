@@ -19,7 +19,7 @@ export const profile = {
 		'Brasília, Distrito Federal, Brasil',
 		'Brasília, Federal District, Brazil'
 	),
-	photo: '/images/lucas-xavier.png',
+	photo: '/images/lucas-xavier-natural.png',
 	about: l(
 		[
 			'Engenheiro de Software e Arquiteto de Soluções com mais de 16 anos de experiência na concepção, desenvolvimento e evolução de plataformas corporativas e governamentais de missão crítica.',

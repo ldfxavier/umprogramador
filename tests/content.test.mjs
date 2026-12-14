@@ -18,14 +18,20 @@ const json = async (file) =>
 			'utf8'
 		)
 	);
-test('preserves every employer, official Portuguese title and employment date', async () => {
+test('preserves employment history with the owner-confirmed XM CODE founding date', async () => {
 	const original = await json('original-experiences');
 	assert.equal(experiences.length, original.length);
 	for (const item of original) {
 		const current = experiences.find((exp) => exp.company === item.company);
 		assert.ok(current);
 		assert.equal(current.title['pt-br'], item.title);
-		assert.equal(current.period['pt-br'], item.period);
+		// The original snapshot is historical; the owner corrected XM CODE to 2026.
+		assert.equal(
+			current.period['pt-br'],
+			item.company === 'XM CODE' ? '2026 — PRESENTE' : item.period
+		);
+		if (item.company === 'XM CODE')
+			assert.equal(current.period['en-us'], '2026 — PRESENT');
 		assert.equal(current.url, item.url);
 	}
 });
