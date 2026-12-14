@@ -1,167 +1,125 @@
-"use client"
-
-import { useState, useEffect } from "react"
-import { cn } from "@/lib/utils"
-import { Github, Linkedin, MessageSquare, Menu, X, Globe } from "lucide-react"
-
-const navItems = [
-  { label: "XM CODE", href: "#xmcode" },
-  { label: "Sobre", href: "#about" },
-  { label: "Experiência", href: "#experience" },
-  { label: "Skills", href: "#skills" },
-  { label: "Certificações", href: "#certifications" },
-  { label: "Formação", href: "#education" },
-  { label: "Contato", href: "#contact" },
-]
-
-export function Navigation() {
-  const [scrolled, setScrolled] = useState(false)
-  const [activeSection, setActiveSection] = useState("")
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
-
-  useEffect(() => {
-    const handleScroll = () => {
-      setScrolled(window.scrollY > 40)
-
-      const sections = navItems.map((item) => item.href.slice(1))
-      for (const section of sections.reverse()) {
-        const element = document.getElementById(section)
-        if (element && element.getBoundingClientRect().top <= 120) {
-          setActiveSection(section)
-          break
-        }
-      }
-    }
-
-    window.addEventListener("scroll", handleScroll)
-    return () => window.removeEventListener("scroll", handleScroll)
-  }, [])
-
-  return (
-    <header
-      className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300 px-6 lg:px-12",
-        scrolled ? "bg-background/90 backdrop-blur-md border-b border-border py-3 shadow-md" : "bg-transparent py-5"
-      )}
-    >
-      <div className="max-w-5xl mx-auto flex items-center justify-between">
-        {/* Brand */}
-        <a href="#" className="font-bold text-foreground hover:text-primary transition-colors flex items-center gap-2">
-          <span className="font-mono text-lg font-black tracking-tight">
-            LX<span className="text-primary">.</span>
-          </span>
-          <span className="text-[11px] font-mono px-2 py-0.5 rounded-full bg-primary/10 text-primary border border-primary/20 hidden sm:inline-block">
-            XM CODE
-          </span>
-        </a>
-
-        {/* Desktop Nav */}
-        <nav className="hidden md:flex items-center gap-6">
-          {navItems.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              className={cn(
-                "text-xs font-medium tracking-wide transition-colors hover:text-primary",
-                activeSection === item.href.slice(1) ? "text-primary font-semibold" : "text-muted-foreground"
-              )}
-            >
-              {item.label}
-            </a>
-          ))}
-        </nav>
-
-        {/* Social and Quick Actions */}
-        <div className="hidden sm:flex items-center gap-3">
-          <a
-            href="https://xmcode.com.br"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-xs text-primary bg-primary/10 hover:bg-primary/20 border border-primary/30 px-2.5 py-1 rounded-md transition-colors font-mono flex items-center gap-1"
-          >
-            <Globe className="h-3 w-3" />
-            xmcode.com.br
-          </a>
-          <a
-            href="https://github.com/ldfxavier"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors p-1"
-            aria-label="GitHub"
-          >
-            <Github className="h-4 w-4" />
-          </a>
-          <a
-            href="https://www.linkedin.com/in/lucas-xavier-209b8999/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="text-muted-foreground hover:text-primary transition-colors p-1"
-            aria-label="LinkedIn"
-          >
-            <Linkedin className="h-4 w-4" />
-          </a>
-        </div>
-
-        {/* Mobile menu toggle */}
-        <button
-          type="button"
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-          className="md:hidden p-2 rounded-lg text-muted-foreground hover:text-foreground hover:bg-secondary"
-          aria-label="Alternar menu"
-        >
-          {mobileMenuOpen ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
-        </button>
-      </div>
-
-      {/* Mobile dropdown */}
-      {mobileMenuOpen && (
-        <div className="md:hidden mt-3 p-4 rounded-xl bg-card border border-border space-y-2 shadow-2xl animate-fade-in">
-          {navItems.map((item) => (
-            <a
-              key={item.href}
-              href={item.href}
-              onClick={() => setMobileMenuOpen(false)}
-              className={cn(
-                "block py-2 px-3 rounded-lg text-sm transition-colors",
-                activeSection === item.href.slice(1)
-                  ? "bg-primary/10 text-primary font-semibold"
-                  : "text-muted-foreground hover:text-foreground hover:bg-secondary/50"
-              )}
-            >
-              {item.label}
-            </a>
-          ))}
-          <div className="pt-3 mt-3 border-t border-border flex items-center justify-between">
-            <a
-              href="https://xmcode.com.br"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-xs text-primary font-mono flex items-center gap-1"
-            >
-              <Globe className="h-3.5 w-3.5" />
-              xmcode.com.br
-            </a>
-            <div className="flex gap-2">
-              <a
-                href="https://github.com/ldfxavier"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-primary p-1"
-              >
-                <Github className="h-4 w-4" />
-              </a>
-              <a
-                href="https://www.linkedin.com/in/lucas-xavier-209b8999/"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-muted-foreground hover:text-primary p-1"
-              >
-                <Linkedin className="h-4 w-4" />
-              </a>
-            </div>
-          </div>
-        </div>
-      )}
-    </header>
-  )
+'use client';
+import { useRef, useState } from 'react';
+import { usePathname } from 'next/navigation';
+import { Menu, X } from 'lucide-react';
+import type { Locale } from '@/content/types';
+import { ui } from '@/content/ui';
+export function Navigation({
+	locale,
+	hasCaseStudies = false,
+}: {
+	locale: Locale;
+	hasCaseStudies?: boolean;
+}) {
+	const [open, setOpen] = useState(false);
+	const toggle = useRef<HTMLButtonElement>(null);
+	const pathname = usePathname();
+	const links = ui.navIds.map((id, index) => ({
+		id,
+		label: ui.nav[locale][index],
+	}));
+	if (hasCaseStudies)
+		links.splice(5, 0, {
+			id: 'case-studies',
+			label: ui.caseStudies[locale],
+		});
+	function languageHref(next: Locale) {
+		return pathname
+			.replace(/^\/(pt-br|en-us)/, `/${next}`)
+			.replace(
+				next === 'en-us'
+					? '/politica-de-privacidade'
+					: '/privacy-policy',
+				next === 'en-us'
+					? '/privacy-policy'
+					: '/politica-de-privacidade'
+			)
+			.replace(
+				next === 'en-us' ? '/projetos/' : '/projects/',
+				next === 'en-us' ? '/projects/' : '/projetos/'
+			)
+			.replace(
+				next === 'en-us' ? '/estudos/' : '/case-studies/',
+				next === 'en-us' ? '/case-studies/' : '/estudos/'
+			);
+	}
+	return (
+		<header
+			className="site-header"
+			onKeyDown={(event) => {
+				if (event.key === 'Escape') {
+					setOpen(false);
+					toggle.current?.focus();
+				}
+			}}
+		>
+			<div className="wrap header-inner">
+				<a
+					className="brand"
+					href={`/${locale}`}
+					aria-label={`Lucas Xavier — ${ui.home[locale]}`}
+				>
+					LX<span>.</span>
+				</a>
+				<nav
+					id="main-navigation"
+					aria-label={ui.menu[locale]}
+					className={`main-nav ${open ? 'is-open' : ''}`}
+				>
+					{links.map((link) => (
+						<a
+							key={link.id}
+							href={`/${locale}#${link.id}`}
+							onClick={() => setOpen(false)}
+						>
+							{link.label}
+						</a>
+					))}
+				</nav>
+				<div className="header-actions">
+					<nav
+						className="language-switch"
+						aria-label={ui.language[locale]}
+					>
+						{(['pt-br', 'en-us'] as const).map((lang) => (
+							<a
+								key={lang}
+								href={languageHref(lang)}
+								hrefLang={lang === 'pt-br' ? 'pt-BR' : 'en-US'}
+								lang={lang === 'pt-br' ? 'pt-BR' : 'en-US'}
+								aria-label={
+									lang === 'pt-br'
+										? 'Português brasileiro'
+										: 'English (United States)'
+								}
+								aria-current={
+									locale === lang ? 'true' : undefined
+								}
+								onClick={() => {
+									document.cookie = `locale=${lang};path=/;max-age=31536000;SameSite=Lax${location.protocol === 'https:' ? ';Secure' : ''}`;
+								}}
+							>
+								{lang === 'pt-br' ? 'PT' : 'EN'}
+							</a>
+						))}
+					</nav>
+					<button
+						ref={toggle}
+						type="button"
+						className="menu-toggle"
+						aria-controls="main-navigation"
+						aria-expanded={open}
+						aria-label={(open ? ui.closeMenu : ui.menu)[locale]}
+						onClick={() => setOpen(!open)}
+					>
+						{open ? (
+							<X aria-hidden="true" />
+						) : (
+							<Menu aria-hidden="true" />
+						)}
+					</button>
+				</div>
+			</div>
+		</header>
+	);
 }

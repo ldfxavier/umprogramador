@@ -31,3 +31,10 @@ yarn-error.log*
 
 # typescript
 *.tsbuildinfo
+
+# Local validation artifacts
+/test-results/
+/playwright-report/
+/docs/qa/*.html
+/docs/qa/*.png
+/docs/qa/*.json

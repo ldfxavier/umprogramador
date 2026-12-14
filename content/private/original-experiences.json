@@ -1,0 +1,102 @@
+[
+  {
+    "period": "2023 — PRESENTE",
+    "title": "Fundador & CTO / Lead Software Architect",
+    "company": "XM CODE",
+    "location": "Brasília, DF",
+    "description": "Fundador e responsável por toda a área de TI, engenharia e arquitetura de software da empresa (CTO). Liderança técnica na concepção, arquitetura de sistemas, infraestrutura e desenvolvimento de ecossistemas corporativos e governamentais de alta escala. Criação das plataformas XM LEGIS (14 módulos com IA, WebSockets e ICP-Brasil) e XM Gestão Pública (35 módulos com biometria facial, previdência RPPS e compras públicas).",
+    "skills": [
+      "Next.js 15",
+      "NestJS",
+      "Node.js",
+      "TypeScript",
+      "AI SDK & Agentes",
+      "Domain-Driven Design",
+      "WebSockets",
+      "PostgreSQL",
+      "ICP-Brasil",
+      "LGPD"
+    ],
+    "url": "https://xmcode.com.br",
+    "current": true
+  },
+  {
+    "period": "AGO 2023 — PRESENTE",
+    "title": "Desenvolvedor Full Stack Sênior",
+    "company": "G4F",
+    "location": "Brasília, DF",
+    "description": "Desenvolvimento full stack e consultoria de software corporativo utilizando ReactJS, React Native, Node.js, PHP e Zend em projetos empresariais de grande impacto.",
+    "skills": [
+      "ReactJS",
+      "React Native",
+      "Node.js",
+      "PHP",
+      "Zend",
+      "Clean Code"
+    ],
+    "url": "https://www.g4f.com.br"
+  },
+  {
+    "period": "MAI 2022 — NOV 2023",
+    "title": "Desenvolvedor Back End",
+    "company": "Basis Tecnologia",
+    "location": "Brasília, DF",
+    "description": "Desenvolvimento backend corporativo com foco em alta disponibilidade, otimização de rotinas críticas e APIs robustas utilizando PHP, Node.js e Laravel para clientes do setor público e privado.",
+    "skills": [
+      "PHP",
+      "Node.js",
+      "Laravel",
+      "PostgreSQL",
+      "REST APIs"
+    ],
+    "url": "https://www.basis.com.br"
+  },
+  {
+    "period": "SET 2021 — JUL 2022",
+    "title": "Desenvolvedor Back End",
+    "company": "CredPago",
+    "location": "Joinville, SC (Remoto)",
+    "description": "Desenvolvimento de microsserviços e APIs para ecossistema financeiro e de garantias imobiliárias, lidando com transações críticas e integrações seguras utilizando PHP, Node.js, Laravel e Adonis.",
+    "skills": [
+      "PHP",
+      "Node.js",
+      "Laravel",
+      "Adonis",
+      "Microsserviços",
+      "MySQL"
+    ],
+    "url": "https://credpago.com.br"
+  },
+  {
+    "period": "JAN 2017 — OUT 2021",
+    "title": "Programador Pleno / Web & Mobile",
+    "company": "Marktclub",
+    "location": "Brasília, DF",
+    "description": "Desenvolvimento mobile (React Native) e web de plataformas de clubes de benefícios e social business, atendendo a grandes entidades associativas e milhares de usuários ativos.",
+    "skills": [
+      "React Native",
+      "ReactJS",
+      "PHP",
+      "Laravel",
+      "Mobile App",
+      "APIs"
+    ],
+    "url": "https://youhuul.com.br"
+  },
+  {
+    "period": "MAI 2011 — DEZ 2016",
+    "title": "Analista de Sistemas & Desenvolvedor Web",
+    "company": "SAGA",
+    "location": "Brasília, DF",
+    "description": "Análise de requisitos, modelagem de banco de dados e desenvolvimento de sistemas internos e portais web utilizando PHP, JavaScript, MySQL, gestão ágil e integração contínua.",
+    "skills": [
+      "PHP",
+      "JavaScript",
+      "MySQL",
+      "Jira",
+      "Bamboo",
+      "HTML/CSS"
+    ],
+    "url": "https://saga.com.br"
+  }
+]

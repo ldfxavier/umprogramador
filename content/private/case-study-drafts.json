@@ -1,0 +1,418 @@
+[
+  {
+    "slug": "rag-licitacoes",
+    "status": "draft",
+    "title": {
+      "pt-br": "Arquitetura RAG aplicada à descoberta de licitações públicas",
+      "en-us": "RAG architecture for public procurement discovery"
+    },
+    "publishedAt": null,
+    "technologies": [],
+    "summary": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "context": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "challenge": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "architecture": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "results": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "learnings": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "decisions": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "tradeOffs": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "seo": {
+      "title": {
+        "pt-br": "Arquitetura RAG aplicada à descoberta de licitações públicas",
+        "en-us": "RAG architecture for public procurement discovery"
+      },
+      "description": {
+        "pt-br": "",
+        "en-us": ""
+      }
+    }
+  },
+  {
+    "slug": "busca-hibrida",
+    "status": "draft",
+    "title": {
+      "pt-br": "Busca híbrida com PostgreSQL, pgvector e Reciprocal Rank Fusion",
+      "en-us": "Hybrid search with PostgreSQL, pgvector, and Reciprocal Rank Fusion"
+    },
+    "publishedAt": null,
+    "technologies": [],
+    "summary": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "context": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "challenge": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "architecture": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "results": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "learnings": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "decisions": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "tradeOffs": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "seo": {
+      "title": {
+        "pt-br": "Busca híbrida com PostgreSQL, pgvector e Reciprocal Rank Fusion",
+        "en-us": "Hybrid search with PostgreSQL, pgvector, and Reciprocal Rank Fusion"
+      },
+      "description": {
+        "pt-br": "",
+        "en-us": ""
+      }
+    }
+  },
+  {
+    "slug": "custos-ia",
+    "status": "draft",
+    "title": {
+      "pt-br": "Estratégias de controle de custos de inteligência artificial",
+      "en-us": "AI cost control strategies"
+    },
+    "publishedAt": null,
+    "technologies": [],
+    "summary": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "context": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "challenge": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "architecture": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "results": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "learnings": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "decisions": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "tradeOffs": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "seo": {
+      "title": {
+        "pt-br": "Estratégias de controle de custos de inteligência artificial",
+        "en-us": "AI cost control strategies"
+      },
+      "description": {
+        "pt-br": "",
+        "en-us": ""
+      }
+    }
+  },
+  {
+    "slug": "ddd-governo",
+    "status": "draft",
+    "title": {
+      "pt-br": "Arquitetura de sistemas governamentais utilizando DDD",
+      "en-us": "Government system architecture with DDD"
+    },
+    "publishedAt": null,
+    "technologies": [],
+    "summary": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "context": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "challenge": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "architecture": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "results": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "learnings": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "decisions": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "tradeOffs": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "seo": {
+      "title": {
+        "pt-br": "Arquitetura de sistemas governamentais utilizando DDD",
+        "en-us": "Government system architecture with DDD"
+      },
+      "description": {
+        "pt-br": "",
+        "en-us": ""
+      }
+    }
+  },
+  {
+    "slug": "qualidade-agentes",
+    "status": "draft",
+    "title": {
+      "pt-br": "Engenharia de qualidade para software desenvolvido por agentes de IA",
+      "en-us": "Quality engineering for agent-developed software"
+    },
+    "publishedAt": null,
+    "technologies": [],
+    "summary": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "context": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "challenge": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "architecture": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "results": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "learnings": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "decisions": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "tradeOffs": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "seo": {
+      "title": {
+        "pt-br": "Engenharia de qualidade para software desenvolvido por agentes de IA",
+        "en-us": "Quality engineering for agent-developed software"
+      },
+      "description": {
+        "pt-br": "",
+        "en-us": ""
+      }
+    }
+  },
+  {
+    "slug": "visao-computacional",
+    "status": "draft",
+    "title": {
+      "pt-br": "Visão computacional aplicada ao controle de acesso",
+      "en-us": "Computer vision for access control"
+    },
+    "publishedAt": null,
+    "technologies": [],
+    "summary": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "context": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "challenge": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "architecture": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "results": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "learnings": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "decisions": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "tradeOffs": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "seo": {
+      "title": {
+        "pt-br": "Visão computacional aplicada ao controle de acesso",
+        "en-us": "Computer vision for access control"
+      },
+      "description": {
+        "pt-br": "",
+        "en-us": ""
+      }
+    }
+  },
+  {
+    "slug": "cicd-rollback",
+    "status": "draft",
+    "title": {
+      "pt-br": "CI/CD com múltiplos ambientes e rollback por versão",
+      "en-us": "Multi-environment CI/CD and version-based rollback"
+    },
+    "publishedAt": null,
+    "technologies": [],
+    "summary": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "context": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "challenge": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "architecture": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "results": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "learnings": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "decisions": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "tradeOffs": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "seo": {
+      "title": {
+        "pt-br": "CI/CD com múltiplos ambientes e rollback por versão",
+        "en-us": "Multi-environment CI/CD and version-based rollback"
+      },
+      "description": {
+        "pt-br": "",
+        "en-us": ""
+      }
+    }
+  },
+  {
+    "slug": "modernizacao-legados",
+    "status": "draft",
+    "title": {
+      "pt-br": "Modernização de sistemas governamentais legados",
+      "en-us": "Modernizing legacy government systems"
+    },
+    "publishedAt": null,
+    "technologies": [],
+    "summary": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "context": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "challenge": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "architecture": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "results": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "learnings": {
+      "pt-br": "",
+      "en-us": ""
+    },
+    "decisions": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "tradeOffs": {
+      "pt-br": [],
+      "en-us": []
+    },
+    "seo": {
+      "title": {
+        "pt-br": "Modernização de sistemas governamentais legados",
+        "en-us": "Modernizing legacy government systems"
+      },
+      "description": {
+        "pt-br": "",
+        "en-us": ""
+      }
+    }
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "title": "JSNSD: OpenJS Node.js Services Developer",
+    "issuer": "The Linux Foundation",
+    "date": "Fev 2025",
+    "code": "d997504a-0e4a-4269-87c3-b163fc8a4559",
+    "verifyUrl": "https://www.credly.com/badges/d997504a-0e4a-4269-87c3-b163fc8a4559",
+    "highlight": true,
+    "topics": [
+      "Node.js Services",
+      "REST APIs",
+      "Security & Microservices",
+      "Performance & Debugging"
+    ]
+  },
+  {
+    "title": "NLW Operator — Fullstack & AI Agents",
+    "issuer": "Rocketseat",
+    "date": "Mar 2026",
+    "hours": "5h",
+    "code": "6b116830-d770-423a-aa41-4b09dc71669b",
+    "verifyUrl": "https://app.rocketseat.com.br/certificates/6b116830-d770-423a-aa41-4b09dc71669b",
+    "highlight": true,
+    "topics": [
+      "AI SDK & Agentes Autônomos",
+      "Claude Opus 4.6 & MCP",
+      "Next.js 15 (App Router, Suspense & Cache API)",
+      "tRPC & Drizzle ORM",
+      "TypeScript & Tailwind CSS",
+      "Playwright & Spec-driven Development"
+    ]
+  },
+  {
+    "title": "NestJS — Arquitetura de Microsserviços & APIs",
+    "issuer": "Faculdade de Tecnologia Rocketseat",
+    "date": "Jun 2024",
+    "hours": "12h",
+    "code": "97284fdd-d391-4e27-ba8a-e20e8c7de960",
+    "verifyUrl": "https://app.rocketseat.com.br/certificates/97284fdd-d391-4e27-ba8a-e20e8c7de960",
+    "topics": [
+      "NestJS Framework",
+      "Injeção de Dependência (IoC)",
+      "Controllers & Services",
+      "Validação com Zod",
+      "Testes Automatizados com Vitest"
+    ]
+  },
+  {
+    "title": "DDD no Node.js & Clean Architecture",
+    "issuer": "Faculdade de Tecnologia Rocketseat",
+    "date": "Jun 2024",
+    "hours": "8h",
+    "code": "79c4de5a-70be-4777-87a5-cb6fb21d7906",
+    "verifyUrl": "https://app.rocketseat.com.br/certificates/79c4de5a-70be-4777-87a5-cb6fb21d7906",
+    "topics": [
+      "Domain-Driven Design (DDD)",
+      "Clean Architecture",
+      "Entidades, Value Objects & Agregados",
+      "Repositórios & Casos de Uso Desacoplados"
+    ]
+  },
+  {
+    "title": "NLW Pocket: Mobile — React Native",
+    "issuer": "Rocketseat",
+    "date": "Dez 2024",
+    "hours": "5h",
+    "code": "f836b165-9165-4031-938c-5a5a126f0a39",
+    "verifyUrl": "https://app.rocketseat.com.br/certificates/f836b165-9165-4031-938c-5a5a126f0a39",
+    "topics": [
+      "React Native & Expo Framework",
+      "Expo Router (File-based routing)",
+      "Leitura de QRCode via Câmera",
+      "Geolocalização & Mapas",
+      "Consumo de APIs Node.js"
+    ]
+  },
+  {
+    "title": "Conectar — Fundamentos de Computação & Programação",
+    "issuer": "Faculdade de Tecnologia Rocketseat",
+    "date": "Set 2022",
+    "hours": "3h",
+    "code": "088fe52a-867d-4c04-8fbc-cb7dea721003",
+    "verifyUrl": "https://app.rocketseat.com.br/certificates/088fe52a-867d-4c04-8fbc-cb7dea721003",
+    "topics": [
+      "Introdução à Programação",
+      "Arquitetura de Computadores",
+      "Protocolos & Funcionamento da Internet"
+    ]
+  }
+]

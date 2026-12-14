@@ -1,0 +1,18 @@
+[
+  {
+    "degree": "Pós-graduação Lato Sensu",
+    "field": "Engenharia de Software",
+    "institution": "Faculdade Focus",
+    "period": "2026",
+    "badge": "Especialização",
+    "description": "Especialização com foco em arquitetura de software para sistemas escaláveis, padrões de projeto modernos, microsserviços, Clean Architecture, qualidade de código e garantia de resiliência em aplicações críticas."
+  },
+  {
+    "degree": "Bacharel em Sistemas de Informação",
+    "field": "Sistemas de Informação e Computação",
+    "institution": "Anhanguera Educacional",
+    "period": "2010 — 2014",
+    "badge": "Graduação",
+    "description": "Formação sólida em algoritmos, estruturas de dados, engenharia de software, modelagem de bancos de dados relacionais e governança de TI."
+  }
+]
